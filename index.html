@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>100x BTEC Optimizer</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#18233b;--line:#293653;--text:#eef3ff;--muted:#aab7d0;--blue:#6d8cff;--cyan:#50d6d0;--good:#62d6a5;--warn:#ffc76b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#1a2850 0,transparent 35%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.65}
+header{padding:28px 5vw 20px;border-bottom:1px solid var(--line);background:#0b1020dd;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:1250px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.logo{width:45px;height:45px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#07101f;font-weight:900;font-size:19px}.brand h1{font-size:19px;margin:0}.brand small{color:var(--muted)}.tag{border:1px solid var(--line);padding:6px 11px;border-radius:30px;color:var(--cyan);font-size:12px}
+main{max-width:1250px;margin:26px auto;padding:0 18px 60px}.hero{padding:26px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(120deg,#182747,#11192c);margin-bottom:20px}.hero h2{font-size:clamp(23px,4vw,34px);margin:0 0 8px}.hero p{color:var(--muted);margin:0;max-width:800px}
+.layout{display:grid;grid-template-columns:220px 1fr;gap:18px}.nav,.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px}.nav{padding:12px;height:max-content;position:sticky;top:105px}.nav button{width:100%;text-align:right;background:transparent;color:var(--muted);border:0;padding:12px;border-radius:11px;cursor:pointer;font:inherit}.nav button.active,.nav button:hover{background:var(--panel2);color:var(--text)}.content{min-width:0}.panel{padding:20px;margin-bottom:16px}.panel h3{margin:0 0 14px;font-size:18px}.muted{color:var(--muted);font-size:13px}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{margin-bottom:13px}label{display:block;font-size:13px;color:#c7d3e9;margin-bottom:6px}input,select,textarea{width:100%;background:#0c1426;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--blue)}textarea{min-height:115px;resize:vertical}.large{min-height:190px}.btns{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.btn{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--panel2);color:var(--text);cursor:pointer;font:inherit}.primary{background:linear-gradient(120deg,var(--blue),#718dff);color:#07101f;border:0;font-weight:bold}.secondary{background:transparent}.danger{color:#ff9b9b}.hidden{display:none!important}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat{background:#0d1629;border:1px solid var(--line);padding:13px;border-radius:12px}.stat b{display:block;font-size:22px}.stat span{color:var(--muted);font-size:12px}.item{padding:12px;border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#0d1629}.item strong{display:block}.item small{color:var(--muted)}.pill{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:2px 8px;font-size:11px;color:var(--cyan);margin-inline-start:6px}.notice{padding:12px;border-radius:12px;background:#302719;border:1px solid #66502b;color:#ffdda1;font-size:13px}.good{color:var(--good)}.progress{height:8px;background:#26324b;border-radius:20px;overflow:hidden}.progress div{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:.25s}.check{display:flex;align-items:center;gap:8px;margin:8px 0;color:var(--muted);font-size:13px}.check input{width:auto}.footer{text-align:center;color:var(--muted);font-size:12px;padding:25px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.nav{position:static;display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.nav button{text-align:center;font-size:12px;padding:8px}.row{grid-template-columns:1fr}.top{align-items:flex-start}.tag{display:none}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="brand"><div class="logo">100x</div><div><h1>100x BTEC Optimizer</h1><small>مساحة عمل ذكية لمهام Pearson BTEC IT</small></div></div><span class="tag">LEVEL 2 + LEVEL 3</span></div></header>
+<main>
+<section class="hero"><h2>حوّل متطلبات المهمة إلى خطة عمل واضحة</h2><p>نظّم الـAssignment Brief والمعايير والمصادر والمسودات، راجع تغطية كل معيار، واحفظ نسخ عملك وتقدّمك في مكان واحد.</p></section>
+<div class="layout">
+<nav class="nav">
+<button class="active" data-tab="home">الرئيسية</button><button data-tab="task">بيانات المهمة</button><button data-tab="criteria">المعايير</button><button data-tab="sources">المصادر</button><button data-tab="draft">مسودة الإجابة</button><button data-tab="review">المراجعة والتحسين</button><button data-tab="versions">الإصدارات</button>
+</nav>
+<div class="content">
+<section id="home" class="tab">
+<div class="panel"><h3>لوحة التقدم</h3><div class="statgrid"><div class="stat"><b id="sCriteria">0</b><span>معيار مضاف</span></div><div class="stat"><b id="sSources">0</b><span>مصدر محفوظ</span></div><div class="stat"><b id="sVersions">0</b><span>نسخة محفوظة</span></div></div><label>اكتمال مساحة العمل</label><div class="progress"><div id="progress"></div></div><p class="muted" id="progressText">أضف بيانات المهمة والمعايير والمصادر للبدء.</p></div>
+<div class="panel"><h3>ابدأ من هنا</h3><div class="item"><strong>1. أدخل تفاصيل المهمة</strong><small>المستوى والوحدة ونص الـAssignment Brief.</small></div><div class="item"><strong>2. أضف المعايير المطلوبة</strong><small>مثل P1 أو M1 أو D1، وحدد فعل المعيار.</small></div><div class="item"><strong>3. أضف المصادر واكتب مسودتك</strong><small>استخدم المصادر التي يسمح بها مدرسك أو المهمة.</small></div><div class="item"><strong>4. راجع واحفظ نسخة</strong><small>استخدم تقرير المراجعة لتعرف ما يحتاج إلى تحسين.</small></div></div>
+<div class="notice">تنبيه: هذه نسخة ويب محلية تعمل في المتصفح وتحفظ بياناتها على الجهاز. لا يوجد اتصال بنموذج ذكاء اصطناعي في هذه النسخة، ولا تدّعي ضمان علامة أو Distinction.</div>
+</section>
+<section id="task" class="tab hidden"><div class="panel"><h3>بيانات المهمة</h3><div class="row"><div class="field"><label>اسم الطالب</label><input id="student" placeholder="اسمك (اختياري)"></div><div class="field"><label>اسم المهمة</label><input id="taskName" placeholder="مثال: Digital Graphics"></div><div class="field"><label>المستوى</label><select id="level"><option>Level 2</option><option>Level 3</option></select></div><div class="field"><label>التخصص</label><input id="subject" value="IT"></div><div class="field"><label>رقم الوحدة</label><input id="unit" placeholder="Unit 6"></div><div class="field"><label>موعد التسليم</label><input id="deadline" type="date"></div></div><div class="field"><label>Assignment Brief — الصق نص المهمة كاملاً</label><textarea id="brief" class="large" placeholder="ضع هنا وصف المهمة والأنشطة والمتطلبات..."></textarea></div><div class="field"><label>تعليمات المدرس أو قيود المهمة</label><textarea id="rules" placeholder="مثال: استخدم الكتاب فقط، لا تستخدم مصادر خارجية..."></textarea></div><div class="btns"><button class="btn primary" onclick="saveTask()">حفظ بيانات المهمة</button></div></div></section>
+<section id="criteria" class="tab hidden"><div class="panel"><h3>إدارة معايير التقييم</h3><div class="row"><div class="field"><label>رمز المعيار</label><input id="critCode" placeholder="P1 / M1 / D1"></div><div class="field"><label>فعل المعيار</label><select id="critVerb"><option>Describe</option><option>Explain</option><option>Compare</option><option>Analyse</option><option>Evaluate</option><option>Demonstrate</option><option>Discuss</option><option>Justify</option><option>Other</option></select></div></div><div class="field"><label>نص المعيار كما ورد في التكليف</label><textarea id="critText" placeholder="الصق نص المعيار حرفياً..."></textarea></div><div class="btns"><button class="btn primary" onclick="addCriterion()">إضافة المعيار</button></div><div id="criteriaList"></div></div></section>
+<section id="sources" class="tab hidden"><div class="panel"><h3>مكتبة المصادر</h3><p class="muted">أدخل المراجع أو المقتطفات التي يسمح لك باستخدامها. لا تضف معلومات لا تستطيع التحقق منها.</p><div class="field"><label>اسم المصدر</label><input id="sourceName" placeholder="اسم الكتاب أو الملف أو الموقع"></div><div class="field"><label>الصفحة أو الرابط أو بيانات المرجع</label><input id="sourceRef" placeholder="صفحة 24 أو رابط المصدر"></div><div class="field"><label>ملاحظات أو مقتطفات مفيدة</label><textarea id="sourceText" placeholder="اكتب المعلومات ذات الصلة بالمهمة..."></textarea></div><div class="btns"><button class="btn primary" onclick="addSource()">حفظ المصدر</button></div><div id="sourcesList"></div></div></section>
+<section id="draft" class="tab hidden"><div class="panel"><h3>مسودة الإجابة</h3><div class="field"><label>المعيار الذي تعمل عليه حالياً</label><select id="draftCriterion"><option value="">مسودة عامة</option></select></div><div class="field"><label>نص المسودة</label><textarea id="draftText" class="large" placeholder="اكتب إجابتك هنا بأسلوبك، ثم استخدم المراجعة لمعرفة النواقص..."></textarea></div><div class="btns"><button class="btn primary" onclick="saveDraft()">حفظ المسودة</button><button class="btn" onclick="saveVersion()">حفظ نسخة جديدة</button><button class="btn" onclick="downloadDraft()">تنزيل المسودة TXT</button></div></div></section>
+<section id="review" class="tab hidden"><div class="panel"><h3>مراجع التغطية والتحسين</h3><p class="muted">هذه مراجعة مساعدة تعتمد على النصوص التي أدخلتها أنت، وليست تقييماً رسمياً من Pearson أو المدرّس.</p><div class="field"><label>المسودة المراد مراجعتها</label><textarea id="reviewDraft" class="large" placeholder="الصق المسودة هنا أو احفظها في قسم المسودة..."></textarea></div><div class="btns"><button class="btn primary" onclick="runReview()">فحص المسودة</button><button class="btn" onclick="makePrompt()">إنشاء تعليمات مراجعة للذكاء الاصطناعي</button></div><div id="reviewResult"></div><div class="field"><label>ملاحظات المراجعة / المدرس</label><textarea id="reviewNotes" placeholder="اكتب ما تريد إصلاحه في النسخة القادمة..."></textarea></div><div class="panel" style="margin-top:18px">
+<h3>مراجعة الذكاء الاصطناعي</h3>
+<p class="muted">يراجع النموذج المسودة وفق المهمة والمعايير والمصادر التي أدخلتها. راجع النتائج بنفسك ولا تعتمد معلومات غير موثقة.</p>
+<div class="field"><label>عدد دورات المراجعة (حد أقصى 100)</label><input id="aiCycles" type="number" min="1" max="100" value="3"></div>
+<div class="btns"><button class="btn primary" id="aiReviewBtn" onclick="runAIReview()">ابدأ مراجعة AI</button></div>
+<div id="aiStatus" class="muted" aria-live="polite"></div>
+<div id="aiResult" class="item" style="white-space:pre-wrap;line-height:1.8"></div>
+</div>
+<div class="notice">لا تضع مفتاح API في الموقع. المفتاح محفوظ على الخادم فقط. لا ترفع بيانات شخصية أو حساسة للذكاء الاصطناعي.</div></div></section>
+<section id="versions" class="tab hidden"><div class="panel"><h3>سجل الإصدارات</h3><p class="muted">احفظ نسخة قبل التعديلات المهمة، ويمكنك استعادة أي نسخة.</p><div id="versionsList"></div><div class="btns"><button class="btn danger" onclick="clearAll()">حذف كل بيانات مساحة العمل</button><button class="btn" onclick="exportData()">تصدير نسخة احتياطية JSON</button><label class="btn secondary" style="display:inline-block">استيراد نسخة احتياطية<input type="file" accept=".json,application/json" style="display:none" onchange="importData(event)"></label></div></div></section>
+</div></div><div class="footer">100x BTEC Optimizer · أداة تنظيم ومراجعة تعليمية · بياناتك محفوظة محلياً في هذا المتصفح</div>
+</main>
+<script>
+const KEY='btec_optimizer_100x_v1';
+let db={task:{},criteria:[],sources:[],draft:'',versions:[],notes:''};
+const $=id=>document.getElementById(id);
+function load(){try{let x=JSON.parse(localStorage.getItem(KEY));if(x)db={...db,...x}}catch(e){};render();fillTask();$('draftText').value=db.draft||'';$('reviewDraft').value=db.draft||'';$('reviewNotes').value=db.notes||''}
+function persist(){localStorage.setItem(KEY,JSON.stringify(db));render()}
+function saveTask(){db.task={student:$('student').value,taskName:$('taskName').value,level:$('level').value,subject:$('subject').value,unit:$('unit').value,deadline:$('deadline').value,brief:$('brief').value,rules:$('rules').value};persist();alert('تم حفظ بيانات المهمة')}
+function fillTask(){let t=db.task||{};for(let k of ['student','taskName','level','subject','unit','deadline','brief','rules'])if(t[k]!==undefined)$(k).value=t[k]}
+function addCriterion(){let code=$('critCode').value.trim().toUpperCase(),text=$('critText').value.trim();if(!code||!text)return alert('أدخل رمز المعيار ونصه');db.criteria.push({id:Date.now(),code,verb:$('critVerb').value,text});$('critCode').value='';$('critText').value='';persist()}
+function addSource(){let name=$('sourceName').value.trim(),text=$('sourceText').value.trim();if(!name||!text)return alert('أدخل اسم المصدر ومحتواه');db.sources.push({id:Date.now(),name,ref:$('sourceRef').value,text});$('sourceName').value='';$('sourceRef').value='';$('sourceText').value='';persist()}
+function del(type,id){if(!confirm('هل تريد الحذف؟'))return;db[type]=db[type].filter(x=>x.id!==id);persist()}
+function render(){ $('criteriaList').innerHTML=db.criteria.map(c=>`<div class="item"><strong>${esc(c.code)} <span class="pill">${esc(c.verb)}</span></strong><small>${esc(c.text)}</small><div class="btns"><button class="btn danger" onclick="del('criteria',${c.id})">حذف</button></div></div>`).join('')||'<p class="muted">لم تضف معايير بعد.</p>';
+$('sourcesList').innerHTML=db.sources.map(s=>`<div class="item"><strong>${esc(s.name)}</strong><small>${esc(s.ref||'')}</small><p>${esc(s.text)}</p><button class="btn danger" onclick="del('sources',${s.id})">حذف</button></div>`).join('')||'<p class="muted">لم تضف مصادر بعد.</p>';
+$('versionsList').innerHTML=db.versions.map((v,i)=>`<div class="item"><strong>نسخة ${db.versions.length-i} · ${new Date(v.date).toLocaleString('ar')}</strong><small>${esc(v.label||'مسودة محفوظة')} · ${v.text.length} حرف</small><p>${esc(v.text.slice(0,180))}${v.text.length>180?'…':''}</p><div class="btns"><button class="btn" onclick="restoreVersion(${i})">استعادة</button><button class="btn danger" onclick="deleteVersion(${i})">حذف</button></div></div>`).join('')||'<p class="muted">لا توجد نسخ محفوظة.</p>';
+$('draftCriterion').innerHTML='<option value="">مسودة عامة</option>'+db.criteria.map(c=>`<option value="${esc(c.code)}">${esc(c.code)} — ${esc(c.verb)}</option>`).join('');
+$('sCriteria').textContent=db.criteria.length;$('sSources').textContent=db.sources.length;$('sVersions').textContent=db.versions.length;
+let n=(db.task.brief?1:0)+(db.criteria.length?1:0)+(db.sources.length?1:0)+(db.draft?1:0),p=n*25;$('progress').style.width=p+'%';$('progressText').textContent=p+'% — '+(p===100?'الأساسيات محفوظة. تابع المراجعة والتحقق.':'أكمل بيانات المهمة والمعايير والمصادر والمسودة.');
+}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function saveDraft(){db.draft=$('draftText').value;db.notes=$('reviewNotes').value;persist();$('reviewDraft').value=db.draft;alert('تم حفظ المسودة')}
+function saveVersion(){let t=$('draftText').value.trim();if(!t)return alert('اكتب مسودة أولاً');db.draft=t;db.versions.unshift({date:new Date().toISOString(),text:t,label:$('draftCriterion').value||'مسودة'});persist();alert('تم حفظ نسخة جديدة')}
+function restoreVersion(i){$('draftText').value=db.versions[i].text;db.draft=db.versions[i].text;persist();document.querySelector('[data-tab="draft"]').click()}
+function deleteVersion(i){db.versions.splice(i,1);persist()}
+function runReview(){let draft=$('reviewDraft').value.trim();if(!draft)return alert('أدخل المسودة أولاً');let out=[],words=draft.split(/\s+/).filter(Boolean).length;out.push(`<div class="item"><strong>طول المسودة</strong><small>${words} كلمة تقريباً · ${draft.length} حرف</small></div>`);for(let c of db.criteria){let found=draft.toLowerCase().includes(c.code.toLowerCase())||draft.toLowerCase().includes(c.text.toLowerCase().slice(0,Math.min(24,c.text.length)));out.push(`<div class="item"><strong>${esc(c.code)} — ${esc(c.verb)} ${found?'<span class="good">· توجد إشارة محتملة</span>':'<span style="color:var(--warn)">· يحتاج تحققاً يدوياً</span>'}</strong><small>${esc(c.text)}</small><p class="muted">${found?'تأكد أن الإجابة تغطي كل أجزاء المعيار وتقدم أدلة مناسبة.':'راجع المسودة وأضف قسماً واضحاً يجيب عن هذا المعيار مع دليل من مصادرك.'}</p></div>`)}let checks=[['وجود شرح أو تحليل يتجاوز التعريف',/(لأن|بسبب|يؤدي إلى|ينتج عن|مما يعني|مقارنة|على الرغم)/.test(draft)],['وجود أمثلة أو أدلة',/(مثال|مثل|على سبيل المثال|دليل|بيانات)/.test(draft)],['وجود تقييم أو حكم مبرر',/(أفضل|عيب|ميزة|لكن|مع ذلك|لذلك|بناءً على)/.test(draft)],['وجود إحالات للمصادر',db.sources.some(s=>draft.includes(s.name)|| (s.ref&&draft.includes(s.ref)))]];out.push('<div class="item"><strong>فحوصات عامة</strong>'+checks.map(c=>`<div class="check">${c[1]?'✓':'○'} ${c[0]}</div>`).join('')+'</div>');$('reviewResult').innerHTML=out.join('');}
+function makePrompt(){let t=db.task,criteria=db.criteria.map(c=>`${c.code} (${c.verb}): ${c.text}`).join('\n'),sources=db.sources.map(s=>`${s.name} — ${s.ref}\n${s.text}`).join('\n\n');let prompt=`أنت مساعد تعليمي لمهمة Pearson BTEC IT. ساعدني على فهم وتحسين مسودتي دون اختلاق معلومات أو مصادر أو ضمان علامة.\n\nالمستوى: ${t.level||'غير محدد'}\nالوحدة: ${t.unit||'غير محددة'}\nاسم المهمة: ${t.taskName||'غير محدد'}\n\nAssignment Brief:\n${t.brief||'غير مضاف'}\n\nتعليمات المدرس:\n${t.rules||'لا توجد'}\n\nالمعايير:\n${criteria||'لم تتم إضافتها'}\n\nالمصادر المسموح بها:\n${sources||'لم تتم إضافة مصادر'}\n\nالمسودة:\n${$('reviewDraft').value||db.draft}\n\nالمطلوب:\n1. اشرح المطلوب من كل معيار بلغة واضحة.\n2. أنشئ قائمة تحقق تربط كل ادعاء بدليل من المصادر المضافة فقط.\n3. حدد النواقص والتكرار والجمل غير الواضحة وأي معلومة بلا سند.\n4. اقترح تحسينات محددة مع الحفاظ على مستوى الطالب وصوته الطبيعي، ولا تكتب ادعاءات لا يفهمها الطالب.\n5. لا تستخدم أي مصدر خارجي إذا كانت تعليمات المهمة تمنع ذلك.\n6. أعطني أسئلة تساعدني على تطوير عملي بنفسي، ثم نسخة منقحة مع توضيح التغييرات.\n7. لا تدّعِ أن العمل يحقق معياراً أو درجة بشكل مؤكد؛ القرار للمدرس.\n8. كرر المراجعة فقط عندما يوجد تعديل حقيقي أو فحص جديد، واحفظ أفضل نسخة مع سبب اختيارها. لا تكرر المراجعة شكلياً لمجرد الوصول إلى 100 دورة.`;GenCopy(prompt)}
+function GenCopy(t){if(navigator.clipboard?.writeText)navigator.clipboard.writeText(t).then(()=>alert('تم نسخ تعليمات المراجعة')).catch(()=>showPrompt(t));else showPrompt(t)}
+function showPrompt(t){let w=window.open('','_blank');w.document.write('<textarea style="width:98%;height:95vh;direction:rtl">'+esc(t)+'</textarea>')}
+function downloadDraft(){let b=new Blob([$('draftText').value],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='BTEC-draft.txt';a.click();URL.revokeObjectURL(a.href)}
+function exportData(){let b=new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='100x-btec-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{db=JSON.parse(r.result);persist();fillTask();$('draftText').value=db.draft||'';alert('تم استيراد النسخة')}catch(err){alert('الملف غير صالح')}};r.readAsText(f)}
+function clearAll(){if(!confirm('سيتم حذف جميع بياناتك المحفوظة من هذا المتصفح. هل أنت متأكد؟'))return;localStorage.removeItem(KEY);db={task:{},criteria:[],sources:[],draft:'',versions:[],notes:''};load()}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));b.classList.add('active');$(b.dataset.tab).classList.remove('hidden');if(b.dataset.tab==='review')$('reviewDraft').value=$('draftText').value||db.draft}));
+load();
+
+async function runAIReview(){
+  const draft = $('reviewDraft').value.trim() || $('draftText').value.trim();
+  if(!draft){ alert('أدخل المسودة أولاً'); return; }
+  const task = db.task || {};
+  const cycles = Math.max(1, Math.min(100, Number($('aiCycles')?.value || 3)));
+  const payload = {
+    level: task.level || 'Level 2 + Level 3',
+    unit: task.unit || '',
+    title: task.taskName || '',
+    brief: task.brief || '',
+    teacher_rules: task.rules || '',
+    criteria: db.criteria || [],
+    sources: db.sources || [],
+    draft,
+    max_cycles: cycles
+  };
+  const btn = $('aiReviewBtn');
+  btn.disabled = true;
+  $('aiStatus').textContent = 'جارٍ إرسال المهمة إلى محرك الذكاء الاصطناعي...';
+  $('aiResult').textContent = '';
+  try{
+    const res = await fetch('/api/review', {
+      method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)
+    });
+    const data = await res.json();
+    if(!res.ok) throw new Error(data.detail || 'حدث خطأ في الخادم');
+    $('aiResult').textContent = data.result || 'لم تصل نتيجة.';
+    $('aiStatus').textContent = `اكتملت المراجعة. الدورات المنفذة: ${data.cycles_completed} من ${cycles}.`;
+  }catch(err){
+    $('aiStatus').textContent = 'تعذر الاتصال: ' + err.message;
+  }finally{ btn.disabled = false; }
+}
+
+</script>
+</body></html>
