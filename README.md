@@ -1,20 +1,22 @@
-# 100x BTEC Optimizer AI
+# 100x BTEC Optimizer — Gemini edition
 
-## نشر الموقع
-1. ارفع كل ملفات هذا المجلد إلى مستودع GitHub جديد.
-2. في Render اختر New + > Blueprint، ثم اربط مستودع GitHub.
-3. وافق على إعدادات `render.yaml`.
-4. في إعدادات الخدمة أضف `OPENAI_API_KEY` كمفتاح سري. لا تضعه في `index.html` ولا في GitHub.
-5. انتظر انتهاء النشر وافتح رابط `onrender.com`.
+## Provider
+This build uses the Google Gemini Developer API instead of OpenAI API.
+A free quota may be available depending on model, region, account eligibility and current Google limits. It is not unlimited or guaranteed. Check the current AI Studio pricing/limits before use.
 
-## محلياً
-```bash
-pip install -r requirements.txt
-export OPENAI_API_KEY="ضع_مفتاحك_في_بيئة_الخادم"
-uvicorn main:app --reload
-```
-على Windows استخدم إعداد متغير البيئة المناسب لنظامك.
+## Deploy on Render
+1. Upload all files in this folder to the root of your GitHub repository.
+2. In Render, create a Python Web Service from that repository.
+3. Build command: `pip install -r requirements.txt`
+4. Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
+5. Add environment variable `GEMINI_API_KEY` in Render. Never put it in GitHub or index.html.
+6. Optional: `GEMINI_MODEL` = `gemini-2.5-flash`.
 
-## تنبيه
-استخدام OpenAI API قد يترتب عليه رسوم مستقلة عن اشتراك ChatGPT. راجع الأسعار والحدود في حساب مزود الخدمة.
-لا ترفع معلومات شخصية أو حساسة. نتائج الأداة مساعدة تعليمية وليست تقييماً رسمياً من Pearson.
+## Get a Gemini API key
+Use Google AI Studio: https://aistudio.google.com/app/apikey
+Review the current free-tier availability and limits for your account before using it.
+
+## Notes
+- API quotas can change; free use is not unlimited or guaranteed.
+- The API key is secret. Do not share screenshots that reveal it.
+- The tool supports educational review; verify sources and edits yourself.
